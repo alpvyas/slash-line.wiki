@@ -1,0 +1,24 @@
+_Minimum Viable Product Feature List_
+# Slash Line
+## 1. Teams
+* Create, read, update, delete teams.
+## 2. Players
+* Users can subscribe/follow to player and team profiles. 
+## 3. User Profile
+* Users can view their team and stats in their profile.
+## 4. Sabermetrics
+* Users will have access to sabermetric data.
+## 5. Bonus: Dark Mode
+* Website viewers can switch between light mode and dark mode.
+## 6. Bonus: Search
+* Users can search players, teams, or stats.
+## 7. Bonus: Forums
+*
+## 8. Bonus: Posts
+
+## 9. Bonus: Comments
+
+## 10. Bonus: Additional Content
+* Content such as videos, news stories, links to blogs and other resources.
+## 11. Leagues
+* Users can participate in established leagues or create their own.
