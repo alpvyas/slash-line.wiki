@@ -15,9 +15,9 @@ _Minimum Viable Product Feature List_
 ## 7. Bonus: Forums
 *
 ## 8. Bonus: Posts
-
+*
 ## 9. Bonus: Comments
-
+*
 ## 10. Bonus: Additional Content
 * Content such as videos, news stories, links to blogs and other resources.
 ## 11. Leagues
