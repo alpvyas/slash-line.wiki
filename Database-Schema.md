@@ -1,4 +1,4 @@
-![Schema Outline](https://github.com/alpvyas/slash-line/blob/main/db_images/slash_line_db.png)
+![Schema Outline]()
 ## `Users`
 
 |**column name**|**data type**|**details**|
