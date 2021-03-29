@@ -22,3 +22,5 @@ _Minimum Viable Product Feature List_
 * Content such as videos, news stories, links to blogs and other resources.
 ## 11. Leagues
 * Users can participate in established leagues or create their own.
+## 12. Payment Processing
+*
