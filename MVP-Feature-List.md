@@ -3,7 +3,7 @@ _Minimum Viable Product Feature List_
 ## 1. Teams
 * Create, read, update, delete teams.
 ## 2. Players
-* Users can subscribe/follow to player and team profiles. 
+* Users can subscribe to/follow player and team profiles. 
 ## 3. User Profile
 * Users can view their team and stats in their profile.
 ## 4. Sabermetrics
