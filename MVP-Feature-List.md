@@ -20,7 +20,7 @@ _Minimum Viable Product Feature List_
 *
 ## 10. Bonus: Additional Content
 * Content such as videos, news stories, links to blogs and other resources.
-## 11. Leagues
+## 11. Bonus: Leagues
 * Users can participate in established leagues or create their own.
-## 12. Payment Processing
+## 12. Bonus: Payment Processing
 *
