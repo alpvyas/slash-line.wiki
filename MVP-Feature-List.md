@@ -7,7 +7,7 @@ _Minimum Viable Product Feature List_
 > ## 3. User Profile
 > * Users can view their team (including players) and stats in their profile.
 > ## 4. Bonus: Sabermetrics
-* Users will have access to sabermetric data for their team and players.
+> * Users will have access to sabermetric data for their team and players.
 > ## 5. Bonus: Leagues
 > * Users can participate in established leagues or create their own.
 > ## 6. Bonus: Search
