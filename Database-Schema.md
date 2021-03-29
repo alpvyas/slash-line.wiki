@@ -1,4 +1,4 @@
-![Schema Outline](https://github.com/W-the-V/EverNoteClone/blob/main/images/pythonschema.png)
+![Schema Outline](https://github.com/alpvyas/slash-line/blob/main/db_images/slash_line_db.png)
 ## `Users`
 
 |**column name**|**data type**|**details**|
@@ -6,7 +6,7 @@
 |`id`|serial|not null, primary key|
 |`first_name`|varchar(30)|not null|
 |`last_name`|varchar(30)|not null|
-|`username`|varchar(15)|not null|
+|`username`|varchar(30)|not null|
 |`email`|varchar(255)|not null, unique|
 |`hashedPassword`|binary|not null|
 
