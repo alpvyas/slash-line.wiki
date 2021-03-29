@@ -23,7 +23,7 @@ _Minimum Viable Product Feature List_
 ## 11. Bonus: Leagues
 * Users can participate in established leagues or create their own.
 ## 12. Bonus: Payment Processing
-*
+* Potential feature implementation for leagues that allow for monetary winnings.
 ## 13. Bonus: International Leagues/Players
 * Japan, Korea, Latin America, Dominican Republic, etc
 ## 14. Bonus: Language Support
