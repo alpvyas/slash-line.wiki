@@ -1,19 +1,19 @@
 ### Slash Line Front End Routes
 
-* Splash: /
+> * Splash: /
 
-* Login: /login
+> * Login: /login
 
-* Sign-up: /signup
+> * Sign-up: /signup
 
-* Home: /home
+> * Home: /home
 
-* Profile: /users/<:id>
+> * Profile: /users/<:id>
 
-* Leagues: /leagues
+> * Leagues: /leagues
 
-* Teams: /teams
+> * Teams: /teams
 
-* Players: /players
+> * Players: /players
 
 > * Stats: /stats
