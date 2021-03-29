@@ -1,6 +1,6 @@
 _Minimum Viable Product Feature List_
 # Slash Line
-> ### 1. Teams
+> ## 1. Teams
 > * CRUD
 > ## 2. Players
 > * Users can subscribe to/follow player and team profiles. Users can also add player to their team. 
