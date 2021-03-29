@@ -2,19 +2,19 @@
 
 > * Splash: /
 
-> ***
+>
 
 > * Login: /login
 
-> ***
+> 
 
 > * Sign-up: /signup
 
-> ***
+> 
 
 > * Home: /home
 
-> ***
+>
 
 > * Profile: /users/<:id>
 
